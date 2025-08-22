@@ -114,8 +114,8 @@ export const portfolioData = {
     {
       title: 'projects.project1.title',
       description: 'projects.project1.description',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
-      technologies: ['Python', 'TensorFlow', 'Computer Vision', 'OpenCV'],
+      image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['Python', 'Deep Learning', 'NLP', 'TensorFlow', 'Social Media API'],
       category: 'AI & Machine Learning',
       color: '#10B981',
       github: 'https://github.com/YoussefDIDI79',
@@ -124,9 +124,9 @@ export const portfolioData = {
     {
       title: 'projects.project2.title',
       description: 'projects.project2.description',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
-      technologies: ['React', 'Node.js', 'MySQL', 'Socket.io'],
-      category: 'Web Development',
+      image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['React 18', 'Python', 'Flask', 'NLTK', 'YouTube API', 'MongoDB'],
+      category: 'NLP & Web Development',
       color: '#3B82F6',
       github: 'https://github.com/YoussefDIDI79',
       demo: '#'
@@ -134,9 +134,9 @@ export const portfolioData = {
     {
       title: 'projects.project3.title',
       description: 'projects.project3.description',
-      image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
-      technologies: ['Cisco', 'VLAN', 'ACL', 'NAT-PAT'],
-      category: 'Network Infrastructure',
+      image: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['React', 'Node.js', 'CSS3', 'Responsive Design', 'SEO'],
+      category: 'Web Development',
       color: '#8B5CF6',
       github: 'https://github.com/YoussefDIDI79',
       demo: '#'
@@ -144,10 +144,30 @@ export const portfolioData = {
     {
       title: 'projects.project4.title',
       description: 'projects.project4.description',
+      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['React', 'Node.js', 'MySQL', 'Socket.io'],
+      category: 'Web Development',
+      color: '#F59E0B',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    },
+    {
+      title: 'projects.project5.title',
+      description: 'projects.project5.description',
+      image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['Cisco', 'VLAN', 'ACL', 'NAT-PAT'],
+      category: 'Network Infrastructure',
+      color: '#06B6D4',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    },
+    {
+      title: 'projects.project6.title',
+      description: 'projects.project6.description',
       image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
       technologies: ['Python', 'Pandas', 'Matplotlib', 'Scikit-learn'],
       category: 'Data Analysis',
-      color: '#06B6D4',
+      color: '#EF4444',
       github: 'https://github.com/YoussefDIDI79',
       demo: '#'
     }
@@ -202,9 +222,9 @@ export const portfolioData = {
 
   statistics: [
     { number: '2+', label: 'stats.experience', icon: 'calendar' },
-    { number: '15+', label: 'stats.projects', icon: 'code' },
+    { number: '20+', label: 'stats.projects', icon: 'code' },
     { number: '8+', label: 'stats.certifications', icon: 'award' },
-    { number: '20+', label: 'stats.technologies', icon: 'tools' }
+    { number: '25+', label: 'stats.technologies', icon: 'tools' }
   ],
 
   testimonials: [
