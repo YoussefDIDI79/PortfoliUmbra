@@ -90,18 +90,15 @@ export default function Hero() {
             <ArrowRight className="ml-2" size={20} />
           </Button>
 
-          <Button
-            asChild
-            variant="outline"
-            size="lg"
-            className="btn-modern border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl font-semibold text-lg hover:border-blue-500 hover:text-blue-600 transition-all duration-300"
+          <a
+            href="/attached_assets/cv jd (1)_1755836629679.pdf"
+            download="CV_Youssef_DIDI.pdf"
+            className="btn-modern border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl font-semibold text-lg hover:border-blue-500 hover:text-blue-600 transition-all duration-300 inline-flex items-center"
             data-testid="download-cv-button"
           >
-            <a href="/attached_assets/cv jd (1)_1755836629679.pdf" download="CV_Youssef_DIDI.pdf">
-              {t('hero.downloadCV')}
-              <Download className="ml-2" size={20} />
-            </a>
-          </Button>
+            {t('hero.downloadCV')}
+            <Download className="ml-2" size={20} />
+          </a>
         </motion.div>
 
         <motion.div
