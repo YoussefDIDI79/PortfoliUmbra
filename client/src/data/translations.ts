@@ -136,18 +136,26 @@ export const translations = {
       viewProject: 'Voir le Projet',
       viewCode: 'Voir le Code',
       project1: {
-        title: 'Système de Vision par Ordinateur',
-        description: 'Développement d\'un système intelligent de reconnaissance d\'objets utilisant l\'IA et le deep learning pour l\'analyse d\'images en temps réel.'
+        title: 'Prédiction des Sujets Tendances sur les Réseaux Sociaux',
+        description: 'Développement d\'un modèle basé sur le deep learning pour identifier, prédire et recommander en temps réel les sujets faisant le buzz sur les réseaux sociaux.'
       },
       project2: {
+        title: 'Analyse Émotionnelle de YouTube',
+        description: 'Application web d\'analyse de sentiments pour commentaires YouTube utilisant React 18, Python Flask, NLTK et l\'API YouTube. Classification automatique des émotions avec visualisations interactives.'
+      },
+      project3: {
+        title: 'SourireCare Dental - Site Web Clinique',
+        description: 'Site web moderne pour clinique dentaire spécialisée dans les soins bucco-dentaires et l\'esthétique du sourire. Interface marketing avec prise de rendez-vous en ligne et témoignages patients.'
+      },
+      project4: {
         title: 'Application de Gestion de Stock',
         description: 'Application web complète pour la gestion des inventaires avec interface intuitive, graphiques dynamiques et système de suivi avancé.'
       },
-      project3: {
+      project5: {
         title: 'Infrastructure Réseau Sécurisée',
         description: 'Configuration complète d\'un réseau d\'entreprise avec VLANs, ACL, et protocoles de sécurité avancés pour optimiser la connectivité.'
       },
-      project4: {
+      project6: {
         title: 'Plateforme d\'Analyse de Données',
         description: 'Système d\'analyse de données intelligent avec visualisations interactives et algorithmes de machine learning pour l\'aide à la décision.'
       }
@@ -353,18 +361,26 @@ export const translations = {
       viewProject: 'View Project',
       viewCode: 'View Code',
       project1: {
-        title: 'Computer Vision System',
-        description: 'Development of an intelligent object recognition system using AI and deep learning for real-time image analysis.'
+        title: 'Social Media Trending Topics Prediction',
+        description: 'Development of a deep learning-based model to identify, predict and recommend trending topics on social media in real-time.'
       },
       project2: {
+        title: 'YouTube Sentiment Analysis',
+        description: 'Web application for YouTube comment sentiment analysis using React 18, Python Flask, NLTK and YouTube API. Automatic emotion classification with interactive visualizations.'
+      },
+      project3: {
+        title: 'SourireCare Dental - Clinic Website',
+        description: 'Modern website for dental clinic specialized in oral care and smile aesthetics. Marketing interface with online appointment booking and patient testimonials.'
+      },
+      project4: {
         title: 'Stock Management Application',
         description: 'Complete web application for inventory management with intuitive interface, dynamic charts and advanced tracking system.'
       },
-      project3: {
+      project5: {
         title: 'Secure Network Infrastructure',
         description: 'Complete configuration of enterprise network with VLANs, ACLs, and advanced security protocols to optimize connectivity.'
       },
-      project4: {
+      project6: {
         title: 'Data Analysis Platform',
         description: 'Intelligent data analysis system with interactive visualizations and machine learning algorithms for decision support.'
       }
