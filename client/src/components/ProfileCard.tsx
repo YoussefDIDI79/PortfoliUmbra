@@ -94,10 +94,16 @@ export default function ProfileCard() {
                   transition={{ duration: 0.3 }}
                   data-testid="profile-image"
                 >
-                  {/* Placeholder for user's photo */}
-                  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-600">
-                    <span className="text-white text-4xl font-bold">YD</span>
-                  </div>
+                  <img 
+                    src="/attached_assets/ydidi.jpg" 
+                    alt="Youssef DIDI" 
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      // Fallback si l'image n'est pas trouvée
+                      e.currentTarget.style.display = 'none';
+                      e.currentTarget.parentElement!.innerHTML = '<div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-600"><span class="text-white text-4xl font-bold">YD</span></div>';
+                    }}
+                  />
                 </motion.div>
               </div>
 
@@ -150,14 +156,16 @@ export default function ProfileCard() {
 
                 {/* Action Buttons */}
                 <div className="mt-6 space-y-3">
-                  <motion.button
-                    className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                  <motion.a
+                    href="/attached_assets/cv jd (1)_1755836629679.pdf"
+                    download="CV_Youssef_DIDI.pdf"
+                    className="block w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 text-center"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     data-testid="download-cv-card-button"
                   >
                     📄 Télécharger CV
-                  </motion.button>
+                  </motion.a>
                   <motion.button
                     className="w-full border-2 border-blue-500 text-blue-600 py-3 rounded-xl font-semibold hover:bg-blue-500 hover:text-white transition-all duration-300"
                     whileHover={{ scale: 1.02 }}

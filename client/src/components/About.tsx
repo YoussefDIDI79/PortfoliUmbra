@@ -53,9 +53,13 @@ export default function About() {
         >
           <motion.div variants={itemVariants} data-testid="about-image-container">
             <img 
-              src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-              alt="AI and technology concepts" 
+              src="/attached_assets/ydidi.jpg" 
+              alt="Youssef DIDI - Administrateur Systèmes & Réseaux" 
               className="rounded-2xl shadow-2xl transform hover:scale-105 transition-all duration-500" 
+              onError={(e) => {
+                // Fallback si l'image n'est pas trouvée
+                e.currentTarget.src = "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600";
+              }}
             />
           </motion.div>
           
