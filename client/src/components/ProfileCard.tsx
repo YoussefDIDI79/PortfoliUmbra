@@ -159,6 +159,8 @@ export default function ProfileCard() {
                   <motion.a
                     href="/attached_assets/cv jd (1)_1755836629679.pdf"
                     download="CV_Youssef_DIDI.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 text-center"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
