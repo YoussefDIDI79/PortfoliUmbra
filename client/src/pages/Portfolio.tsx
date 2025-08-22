@@ -3,6 +3,10 @@ import Navigation from '@/components/Navigation';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Experience from '@/components/Experience';
+import Projects from '@/components/Projects';
+import Services from '@/components/Services';
+import Statistics from '@/components/Statistics';
+import Testimonials from '@/components/Testimonials';
 import Education from '@/components/Education';
 import Skills from '@/components/Skills';
 import Contact from '@/components/Contact';
@@ -36,8 +40,12 @@ export default function Portfolio() {
 
       <Navigation />
       <Hero />
+      <Statistics />
       <About />
       <Experience />
+      <Projects />
+      <Services />
+      <Testimonials />
       <Education />
       <Skills />
       <Contact />
