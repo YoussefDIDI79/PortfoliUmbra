@@ -4,6 +4,8 @@ export const translations = {
       home: 'Accueil',
       about: 'À propos',
       experience: 'Expérience',
+      projects: 'Projets',
+      services: 'Services',
       skills: 'Compétences',
       contact: 'Contact',
     },
@@ -128,6 +130,88 @@ export const translations = {
         description: 'Une erreur est survenue lors de l\'envoi du message.',
       },
     },
+    projects: {
+      title: 'Mes Projets',
+      subtitle: 'Découvrez mes réalisations techniques et innovations',
+      viewProject: 'Voir le Projet',
+      viewCode: 'Voir le Code',
+      project1: {
+        title: 'Système de Vision par Ordinateur',
+        description: 'Développement d\'un système intelligent de reconnaissance d\'objets utilisant l\'IA et le deep learning pour l\'analyse d\'images en temps réel.'
+      },
+      project2: {
+        title: 'Application de Gestion de Stock',
+        description: 'Application web complète pour la gestion des inventaires avec interface intuitive, graphiques dynamiques et système de suivi avancé.'
+      },
+      project3: {
+        title: 'Infrastructure Réseau Sécurisée',
+        description: 'Configuration complète d\'un réseau d\'entreprise avec VLANs, ACL, et protocoles de sécurité avancés pour optimiser la connectivité.'
+      },
+      project4: {
+        title: 'Plateforme d\'Analyse de Données',
+        description: 'Système d\'analyse de données intelligent avec visualisations interactives et algorithmes de machine learning pour l\'aide à la décision.'
+      }
+    },
+    services: {
+      title: 'Mes Services',
+      subtitle: 'Solutions professionnelles adaptées à vos besoins',
+      service1: {
+        title: 'Administration Systèmes',
+        description: 'Configuration, maintenance et optimisation de vos infrastructures IT pour une performance maximale.',
+        feature1: 'Installation et configuration de serveurs',
+        feature2: 'Monitoring et maintenance proactive',
+        feature3: 'Optimisation des performances système'
+      },
+      service2: {
+        title: 'Solutions IA & Machine Learning',
+        description: 'Développement de solutions intelligentes utilisant l\'IA pour automatiser et optimiser vos processus.',
+        feature1: 'Développement d\'algorithmes IA',
+        feature2: 'Analyse prédictive et recommandations',
+        feature3: 'Vision par ordinateur et traitement d\'images'
+      },
+      service3: {
+        title: 'Gestion de Réseaux',
+        description: 'Conception, déploiement et sécurisation de votre infrastructure réseau pour une connectivité optimale.',
+        feature1: 'Configuration VLAN et routage',
+        feature2: 'Sécurisation et ACL avancées',
+        feature3: 'Diagnostic et résolution de pannes'
+      },
+      service4: {
+        title: 'Analyse de Données',
+        description: 'Transformation de vos données en insights exploitables avec des outils d\'analyse et de visualisation avancés.',
+        feature1: 'Collecte et nettoyage de données',
+        feature2: 'Création de tableaux de bord',
+        feature3: 'Rapports automatisés et KPIs'
+      }
+    },
+    stats: {
+      experience: 'Années d\'Expérience',
+      projects: 'Projets Réalisés',
+      certifications: 'Certifications',
+      technologies: 'Technologies Maîtrisées'
+    },
+    testimonials: {
+      title: 'Témoignages Clients',
+      subtitle: 'Ce que disent mes collaborateurs et clients',
+      client1: {
+        name: 'Ahmed Benali',
+        role: 'Directeur IT',
+        company: 'TechCorp Maroc',
+        message: 'Youssef a transformé notre infrastructure IT. Son expertise technique et son professionnalisme sont remarquables. Je le recommande vivement.'
+      },
+      client2: {
+        name: 'Sarah Martinez',
+        role: 'Chef de Projet',
+        company: 'Digital Solutions',
+        message: 'Excellent travail sur notre projet d\'IA. Youssef a su comprendre nos besoins et livrer une solution parfaitement adaptée dans les délais.'
+      },
+      client3: {
+        name: 'Mohamed Alaoui',
+        role: 'Responsable Technique',
+        company: 'InnovaTech',
+        message: 'Collaboration exceptionnelle ! Youssef maîtrise parfaitement les technologies modernes et apporte toujours des solutions innovantes.'
+      }
+    },
     footer: {
       copyright: '© 2024 Youssef DIDI. Tous droits réservés.',
     },
@@ -137,6 +221,8 @@ export const translations = {
       home: 'Home',
       about: 'About',
       experience: 'Experience',
+      projects: 'Projects',
+      services: 'Services',
       skills: 'Skills',
       contact: 'Contact',
     },
@@ -260,6 +346,88 @@ export const translations = {
         title: 'Error',
         description: 'An error occurred while sending the message.',
       },
+    },
+    projects: {
+      title: 'My Projects',
+      subtitle: 'Discover my technical achievements and innovations',
+      viewProject: 'View Project',
+      viewCode: 'View Code',
+      project1: {
+        title: 'Computer Vision System',
+        description: 'Development of an intelligent object recognition system using AI and deep learning for real-time image analysis.'
+      },
+      project2: {
+        title: 'Stock Management Application',
+        description: 'Complete web application for inventory management with intuitive interface, dynamic charts and advanced tracking system.'
+      },
+      project3: {
+        title: 'Secure Network Infrastructure',
+        description: 'Complete configuration of enterprise network with VLANs, ACLs, and advanced security protocols to optimize connectivity.'
+      },
+      project4: {
+        title: 'Data Analysis Platform',
+        description: 'Intelligent data analysis system with interactive visualizations and machine learning algorithms for decision support.'
+      }
+    },
+    services: {
+      title: 'My Services',
+      subtitle: 'Professional solutions tailored to your needs',
+      service1: {
+        title: 'Systems Administration',
+        description: 'Configuration, maintenance and optimization of your IT infrastructure for maximum performance.',
+        feature1: 'Server installation and configuration',
+        feature2: 'Proactive monitoring and maintenance',
+        feature3: 'System performance optimization'
+      },
+      service2: {
+        title: 'AI & Machine Learning Solutions',
+        description: 'Development of intelligent solutions using AI to automate and optimize your processes.',
+        feature1: 'AI algorithm development',
+        feature2: 'Predictive analysis and recommendations',
+        feature3: 'Computer vision and image processing'
+      },
+      service3: {
+        title: 'Network Management',
+        description: 'Design, deployment and securing of your network infrastructure for optimal connectivity.',
+        feature1: 'VLAN configuration and routing',
+        feature2: 'Advanced security and ACLs',
+        feature3: 'Troubleshooting and problem resolution'
+      },
+      service4: {
+        title: 'Data Analysis',
+        description: 'Transform your data into actionable insights with advanced analysis and visualization tools.',
+        feature1: 'Data collection and cleaning',
+        feature2: 'Dashboard creation',
+        feature3: 'Automated reports and KPIs'
+      }
+    },
+    stats: {
+      experience: 'Years Experience',
+      projects: 'Projects Completed',
+      certifications: 'Certifications',
+      technologies: 'Technologies Mastered'
+    },
+    testimonials: {
+      title: 'Client Testimonials',
+      subtitle: 'What my collaborators and clients say',
+      client1: {
+        name: 'Ahmed Benali',
+        role: 'IT Director',
+        company: 'TechCorp Morocco',
+        message: 'Youssef transformed our IT infrastructure. His technical expertise and professionalism are remarkable. I highly recommend him.'
+      },
+      client2: {
+        name: 'Sarah Martinez',
+        role: 'Project Manager',
+        company: 'Digital Solutions',
+        message: 'Excellent work on our AI project. Youssef understood our needs and delivered a perfectly adapted solution on time.'
+      },
+      client3: {
+        name: 'Mohamed Alaoui',
+        role: 'Technical Manager',
+        company: 'InnovaTech',
+        message: 'Exceptional collaboration! Youssef perfectly masters modern technologies and always brings innovative solutions.'
+      }
     },
     footer: {
       copyright: '© 2024 Youssef DIDI. All rights reserved.',

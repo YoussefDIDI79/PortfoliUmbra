@@ -23,6 +23,8 @@ export default function Navigation() {
     { href: '#home', key: 'nav.home' },
     { href: '#about', key: 'nav.about' },
     { href: '#experience', key: 'nav.experience' },
+    { href: '#projects', key: 'nav.projects' },
+    { href: '#services', key: 'nav.services' },
     { href: '#skills', key: 'nav.skills' },
     { href: '#contact', key: 'nav.contact' },
   ];

@@ -110,6 +110,130 @@ export const portfolioData = {
     },
   ],
 
+  projects: [
+    {
+      title: 'projects.project1.title',
+      description: 'projects.project1.description',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['Python', 'TensorFlow', 'Computer Vision', 'OpenCV'],
+      category: 'AI & Machine Learning',
+      color: '#10B981',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    },
+    {
+      title: 'projects.project2.title',
+      description: 'projects.project2.description',
+      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['React', 'Node.js', 'MySQL', 'Socket.io'],
+      category: 'Web Development',
+      color: '#3B82F6',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    },
+    {
+      title: 'projects.project3.title',
+      description: 'projects.project3.description',
+      image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['Cisco', 'VLAN', 'ACL', 'NAT-PAT'],
+      category: 'Network Infrastructure',
+      color: '#8B5CF6',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    },
+    {
+      title: 'projects.project4.title',
+      description: 'projects.project4.description',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400',
+      technologies: ['Python', 'Pandas', 'Matplotlib', 'Scikit-learn'],
+      category: 'Data Analysis',
+      color: '#06B6D4',
+      github: 'https://github.com/YoussefDIDI79',
+      demo: '#'
+    }
+  ],
+
+  services: [
+    {
+      title: 'services.service1.title',
+      description: 'services.service1.description',
+      icon: 'server',
+      color: '#10B981',
+      features: [
+        'services.service1.feature1',
+        'services.service1.feature2',
+        'services.service1.feature3'
+      ]
+    },
+    {
+      title: 'services.service2.title',
+      description: 'services.service2.description',
+      icon: 'brain',
+      color: '#3B82F6',
+      features: [
+        'services.service2.feature1',
+        'services.service2.feature2',
+        'services.service2.feature3'
+      ]
+    },
+    {
+      title: 'services.service3.title',
+      description: 'services.service3.description',
+      icon: 'network',
+      color: '#8B5CF6',
+      features: [
+        'services.service3.feature1',
+        'services.service3.feature2',
+        'services.service3.feature3'
+      ]
+    },
+    {
+      title: 'services.service4.title',
+      description: 'services.service4.description',
+      icon: 'analytics',
+      color: '#06B6D4',
+      features: [
+        'services.service4.feature1',
+        'services.service4.feature2',
+        'services.service4.feature3'
+      ]
+    }
+  ],
+
+  statistics: [
+    { number: '2+', label: 'stats.experience', icon: 'calendar' },
+    { number: '15+', label: 'stats.projects', icon: 'code' },
+    { number: '8+', label: 'stats.certifications', icon: 'award' },
+    { number: '20+', label: 'stats.technologies', icon: 'tools' }
+  ],
+
+  testimonials: [
+    {
+      name: 'testimonials.client1.name',
+      role: 'testimonials.client1.role',
+      company: 'testimonials.client1.company',
+      message: 'testimonials.client1.message',
+      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150',
+      rating: 5
+    },
+    {
+      name: 'testimonials.client2.name',
+      role: 'testimonials.client2.role',
+      company: 'testimonials.client2.company',
+      message: 'testimonials.client2.message',
+      avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b798?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150',
+      rating: 5
+    },
+    {
+      name: 'testimonials.client3.name',
+      role: 'testimonials.client3.role',
+      company: 'testimonials.client3.company',
+      message: 'testimonials.client3.message',
+      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150',
+      rating: 5
+    }
+  ],
+
   certifications: [
     {
       name: 'education.cert1',
