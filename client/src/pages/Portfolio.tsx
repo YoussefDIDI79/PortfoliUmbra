@@ -6,6 +6,7 @@ import Experience from '@/components/Experience';
 import Education from '@/components/Education';
 import Skills from '@/components/Skills';
 import Contact from '@/components/Contact';
+import ProfileCard from '@/components/ProfileCard';
 import Footer from '@/components/Footer';
 
 export default function Portfolio() {
@@ -40,6 +41,7 @@ export default function Portfolio() {
       <Education />
       <Skills />
       <Contact />
+      <ProfileCard />
       <Footer />
     </div>
   );

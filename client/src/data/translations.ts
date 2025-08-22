@@ -24,10 +24,10 @@ export const translations = {
       contactMe: 'Me Contacter',
       viewPortfolio: 'Voir Portfolio',
       personalInfo: {
-        location: 'Rabat, Maroc',
-        availability: 'Disponible',
-        phone: '+212 762 267 007',
-        email: 'youssefdidi792@gmail.com',
+        location: 'Localisation',
+        availability: 'Statut',
+        phone: 'Téléphone',
+        email: 'Email',
       },
     },
     experience: {
@@ -157,10 +157,10 @@ export const translations = {
       contactMe: 'Contact Me',
       viewPortfolio: 'View Portfolio',
       personalInfo: {
-        location: 'Rabat, Morocco',
-        availability: 'Available',
-        phone: '+212 762 267 007',
-        email: 'youssefdidi792@gmail.com',
+        location: 'Location',
+        availability: 'Status',
+        phone: 'Phone',
+        email: 'Email',
       },
     },
     experience: {
