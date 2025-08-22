@@ -95,8 +95,8 @@ export default function Contact() {
   ];
 
   const socialLinks = [
-    { icon: Linkedin, href: '#', gradient: 'from-blue-600 to-blue-700' },
-    { icon: Github, href: '#', gradient: 'from-gray-700 to-gray-800' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/youssefdidi/', gradient: 'from-blue-600 to-blue-700' },
+    { icon: Github, href: 'https://github.com/YoussefDIDI79', gradient: 'from-gray-700 to-gray-800' },
     { icon: Twitter, href: '#', gradient: 'from-blue-500 to-blue-600' },
   ];
 
@@ -156,6 +156,8 @@ export default function Contact() {
                   <motion.a
                     key={index}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`w-12 h-12 bg-gradient-to-r ${social.gradient} rounded-lg flex items-center justify-center hover:scale-110 transition-all duration-300`}
                     whileHover={{ scale: 1.1 }}
                     data-testid={`social-link-${index}`}

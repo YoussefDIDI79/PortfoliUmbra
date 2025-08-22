@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import { useLanguage } from '@/hooks/useLanguage';
 
 export default function Footer() {
@@ -41,6 +42,38 @@ export default function Footer() {
                 {t(link.key)}
               </motion.a>
             ))}
+          </div>
+          
+          {/* Social Links */}
+          <div className="flex justify-center space-x-4 mb-8">
+            <motion.a
+              href="https://www.linkedin.com/in/youssefdidi/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors duration-300"
+              whileHover={{ scale: 1.1, y: -2 }}
+              data-testid="footer-linkedin"
+            >
+              <Linkedin className="text-white" size={18} />
+            </motion.a>
+            <motion.a
+              href="https://github.com/YoussefDIDI79"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-900 transition-colors duration-300"
+              whileHover={{ scale: 1.1, y: -2 }}
+              data-testid="footer-github"
+            >
+              <Github className="text-white" size={18} />
+            </motion.a>
+            <motion.a
+              href="mailto:youssefdidi792@gmail.com"
+              className="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700 transition-colors duration-300"
+              whileHover={{ scale: 1.1, y: -2 }}
+              data-testid="footer-email"
+            >
+              <Mail className="text-white" size={18} />
+            </motion.a>
           </div>
           
           <div className="border-t border-gray-800 pt-8">

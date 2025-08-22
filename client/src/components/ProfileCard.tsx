@@ -168,14 +168,30 @@ export default function ProfileCard() {
                   >
                     📄 Télécharger CV
                   </motion.a>
-                  <motion.button
-                    className="w-full border-2 border-blue-500 text-blue-600 py-3 rounded-xl font-semibold hover:bg-blue-500 hover:text-white transition-all duration-300"
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                    data-testid="contact-card-button"
-                  >
-                    💬 Me Contacter
-                  </motion.button>
+                  <div className="grid grid-cols-2 gap-3">
+                    <motion.a
+                      href="https://www.linkedin.com/in/youssefdidi/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700 transition-all duration-300 text-center text-sm"
+                      whileHover={{ scale: 1.02 }}
+                      whileTap={{ scale: 0.98 }}
+                      data-testid="linkedin-card-button"
+                    >
+                      💼 LinkedIn
+                    </motion.a>
+                    <motion.a
+                      href="https://github.com/YoussefDIDI79"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="bg-gray-800 text-white py-3 rounded-xl font-semibold hover:bg-gray-900 transition-all duration-300 text-center text-sm"
+                      whileHover={{ scale: 1.02 }}
+                      whileTap={{ scale: 0.98 }}
+                      data-testid="github-card-button"
+                    >
+                      💻 GitHub
+                    </motion.a>
+                  </div>
                 </div>
               </div>
 
