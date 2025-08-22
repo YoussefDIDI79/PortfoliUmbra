@@ -1,0 +1,46 @@
+import { useEffect } from 'react';
+import Navigation from '@/components/Navigation';
+import Hero from '@/components/Hero';
+import About from '@/components/About';
+import Experience from '@/components/Experience';
+import Education from '@/components/Education';
+import Skills from '@/components/Skills';
+import Contact from '@/components/Contact';
+import Footer from '@/components/Footer';
+
+export default function Portfolio() {
+  useEffect(() => {
+    // Smooth scrolling for anchor links
+    const handleAnchorClick = (e: Event) => {
+      const target = e.target as HTMLAnchorElement;
+      if (target.hash) {
+        e.preventDefault();
+        const element = document.querySelector(target.hash);
+        element?.scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+
+    document.addEventListener('click', handleAnchorClick);
+    return () => document.removeEventListener('click', handleAnchorClick);
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-white text-gray-900 overflow-x-hidden">
+      {/* Floating Background Shapes */}
+      <div className="floating-shapes">
+        <div className="shape w-32 h-32 bg-blue-500/10 rounded-full"></div>
+        <div className="shape w-24 h-24 bg-purple-500/10 rounded-full"></div>
+        <div className="shape w-20 h-20 bg-cyan-500/10 rounded-full"></div>
+      </div>
+
+      <Navigation />
+      <Hero />
+      <About />
+      <Experience />
+      <Education />
+      <Skills />
+      <Contact />
+      <Footer />
+    </div>
+  );
+}
